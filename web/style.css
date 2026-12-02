@@ -1,2 +1,41 @@
-:root{color-scheme:dark;font:16px/1.6 system-ui,sans-serif;background:#111822;color:#e8edf4}body{margin:0}main{max-width:1050px;margin:auto;padding:48px 24px}header{border-bottom:1px solid #435269;margin-bottom:30px}header>p:first-child{color:#79c7ea;letter-spacing:.13em;font-size:.8rem}h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.1}h2{font-size:1.25rem}section{margin:24px 0;padding:20px;background:#1a2533;border:1px solid #354459;border-radius:8px}.controls{display:flex;gap:20px;align-items:center;flex-wrap:wrap}button,input{font:inherit}button{background:#283b50;color:#fff;border:1px solid #7890ab;padding:8px 14px;border-radius:4px;cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #9cddfc;outline-offset:3px}li{margin:12px 0;overflow-wrap:anywhere}.badge{font-size:.75rem;color:#9cddfc;margin-left:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#101923;padding:14px}#fields{display:flex;gap:8px;flex-wrap:wrap}#error{color:#ffb9b9}#identity{overflow-wrap:anywhere}
-.filters{display:flex;gap:14px;flex-wrap:wrap;align-items:center}select,input[type=search],input[id^=l-],input[id=f-duration]{font:inherit;background:#101923;color:#e8edf4;border:1px solid #7890ab;border-radius:4px;padding:4px 8px}.hit{border-left:3px solid #9cddfc;padding-left:8px}.active{background:#283b50}.gap{color:#f0d090}
+:root{color-scheme:dark;font:16px/1.6 system-ui,sans-serif;background:#0e1116;color:#e6e8ec}body{margin:0}main{max-width:1050px;margin:auto;padding:48px 24px}header{border-bottom:1px solid #435269;margin-bottom:30px}header>p:first-child{color:#4fb6c4;letter-spacing:.13em;font-size:.8rem}h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.1}h2{font-size:1.25rem}section{margin:24px 0;padding:20px;background:#171b22;border:1px solid #2a303a;border-radius:8px}.controls{display:flex;gap:20px;align-items:center;flex-wrap:wrap}button,input{font:inherit}button{background:#283b50;color:#fff;border:1px solid #7890ab;padding:8px 14px;border-radius:4px;cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #4fb6c4;outline-offset:3px}li{margin:12px 0;overflow-wrap:anywhere}.badge{font-size:.75rem;color:#4fb6c4;margin-left:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#12161c;padding:14px}#fields{display:flex;gap:8px;flex-wrap:wrap}#error{color:#ffb9b9}#identity{overflow-wrap:anywhere}
+.filters{display:flex;gap:14px;flex-wrap:wrap;align-items:center}select,input[type=search],input[id^=l-],input[id=f-duration]{font:inherit;background:#12161c;color:#e6e8ec;border:1px solid #7890ab;border-radius:4px;padding:4px 8px}.hit{border-left:3px solid #4fb6c4;padding-left:8px}.active{background:#283b50}.gap{color:#f0d090}
+
+/* Circuit Drift Labs shared palette and navigation. No remote resources. */
+:root {
+  --cdl-background: #0E1116;
+  --cdl-panel: #171B22;
+  --cdl-border: #2A303A;
+  --cdl-primary: #E8532A;
+  --cdl-secondary: #4FB6C4;
+  --cdl-text: #E6E8EC;
+  --cdl-muted: #8A929E;
+  --cdl-success: #7BC96F;
+  --cdl-warning: #F2C14E;
+  --cdl-font: Inter, "Space Grotesk", system-ui, sans-serif;
+}
+.cdl-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  max-width: 100%;
+  padding: .5rem .75rem;
+  border: 1px solid var(--cdl-border);
+  border-radius: 4px;
+  background: var(--cdl-panel);
+  color: var(--cdl-text);
+  font: 600 .875rem/1.4 var(--cdl-font);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.cdl-home-link svg, .cdl-home-link img {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+}
+.cdl-home-link:hover { color: var(--cdl-secondary); }
+.cdl-home-link:focus-visible { outline: 3px solid var(--cdl-secondary); outline-offset: 3px; }
+.cdl-footer { margin-block: 1.5rem; }
+@media (forced-colors: active) {
+  .cdl-home-link { border: 1px solid LinkText; color: LinkText; }
+}

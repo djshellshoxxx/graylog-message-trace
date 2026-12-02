@@ -1,5 +1,11 @@
 # Graylog Message Trace
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 Explain the path of a Graylog message while keeping stored facts, recorded execution, and replay results distinct.
 
 **Status: development foundation, not an installable Graylog plugin.** An optional read-only CLI can retrieve one authorized stored message through Graylog's REST API. The native plugin, exact recording, processing reconstruction and replay are not implemented.
